@@ -3,6 +3,7 @@
 1. run camera_calibration to calculate intrinsics and extrinsics (use the corner of the chessboard as world origin)
 ```
 mkdir build
+cd build
 cmake ..
 cd ..
 ./build/camera_calibration
