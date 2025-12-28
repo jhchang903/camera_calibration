@@ -1,0 +1,187 @@
+%YAML:1.0
+---
+images:
+   -
+      image_path: "calibration_images/frame-5.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 8.4103348544379986e-01, 2.9526061582345375e-01,
+             2.8055466088838492e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -8.1883182444273150e-01, -1.3058268665490214e-01,
+             5.5898354647142834e-01, 2.4408968692528638e-01,
+             -9.6056663819845955e-01, 1.3316139950010109e-01,
+             5.1955237273686228e-01, 2.4547891055261239e-01,
+             8.1841641995832326e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 3.9268069344191503e+02, 2.5006554874226336e+02,
+             1.1559171141444720e+03 ]
+   -
+      image_path: "calibration_images/frame-0.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 8.8225312433778846e-01, 2.6794737968176924e-01,
+             2.8796847922832325e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -8.2337892038039484e-01, -6.0486367132812968e-02,
+             5.6425929577127032e-01, 1.6355247459353284e-01,
+             -9.7740749247920533e-01, 1.3388495695874036e-01,
+             5.4341304872771234e-01, 2.0252405545165869e-01,
+             8.1466942095298145e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 4.3870554696277696e+02, 4.3231650312856817e+02,
+             1.3392931616421681e+03 ]
+   -
+      image_path: "calibration_images/frame-3.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 1.0207494719420331e+00, -6.3236095740952936e-01,
+             2.8829853314715872e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -7.8619207608397501e-01, -1.4946919427170691e-01,
+             5.9963403794859416e-01, -1.1522851509420486e-01,
+             -9.1783703077548795e-01, -3.7986520536424573e-01,
+             6.0714447112030412e-01, -3.6774195423014044e-01,
+             7.0437308742387628e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 2.8201535816315533e+02, 3.7635149743622833e+02,
+             1.4325778370158564e+03 ]
+   -
+      image_path: "calibration_images/frame-1.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 8.7199994049259844e-01, 2.2187518039225429e-01,
+             2.8802376580300977e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -8.2593537985450438e-01, -7.5798259846703311e-02,
+             5.5864601681996018e-01, 1.6046529733605397e-01,
+             -9.8154041318435936e-01, 1.0406394974595656e-01,
+             5.4044577586974196e-01, 1.7559339705720378e-01,
+             8.2285194430982833e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 4.8267489713710074e+02, 3.3397452050197194e+02,
+             1.2972333185410337e+03 ]
+   -
+      image_path: "calibration_images/frame-4.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ -4.5547662528885308e-01, 3.4431126595252243e-01,
+             3.0702703791677388e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -9.5728473244108270e-01, -5.0524369224949704e-02,
+             -2.8469848814074439e-01, -1.3791830237201465e-02,
+             -9.7551602041934438e-01, 2.1949551094250991e-01,
+             -2.8881780840854121e-01, 2.1404621468184443e-01,
+             9.3314976907593006e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 3.8322726639732963e+02, 3.8942521326518516e+02,
+             2.0830418924797814e+03 ]
+   -
+      image_path: "calibration_images/frame-6.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 1.1250120565315873e-01, 5.3398783985019571e-01,
+             3.0739039615016255e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -9.9721060307662945e-01, -6.9952070088232406e-03,
+             7.4310700376518171e-02, 3.1647072291006315e-02,
+             -9.4130231121719610e-01, 3.3607799944740913e-01,
+             6.7597898835339301e-02, 3.3749226061654902e-01,
+             9.3889802326822402e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 4.8853301141906775e+02, 3.3228537097717930e+02,
+             1.4319783495570998e+03 ]
+   -
+      image_path: "calibration_images/frame-7.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 1.7119873555739473e-01, 5.9225792770889796e-01,
+             3.0375096757846598e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -9.9301263741055035e-01, -2.0195786139109165e-02,
+             1.1626707257502496e-01, 6.2395680428386724e-02,
+             -9.2611704952755280e-01, 3.7204030646995628e-01,
+             1.0016327174579211e-01, 3.7669528905549604e-01,
+             9.2090606372016881e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 5.6272240455481733e+02, 3.6293421556469525e+02,
+             1.3047224469476960e+03 ]
+   -
+      image_path: "calibration_images/frame-2.png"
+      rotation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ -2.7276027820535270e-01, 1.8892943385336403e-01,
+             3.0824481176366874e+00 ]
+      rotation_matrix: !!opencv-matrix
+         rows: 3
+         cols: 3
+         dt: d
+         data: [ -9.8367137255000692e-01, -5.1807282985418264e-02,
+             -1.7235613205005026e-01, 3.0370458269848334e-02,
+             -9.9172151843750389e-01, 1.2476403781735815e-01,
+             -1.7739297080229807e-01, 1.1749227760870315e-01,
+             9.7710147815477999e-01 ]
+      translation_vector: !!opencv-matrix
+         rows: 3
+         cols: 1
+         dt: d
+         data: [ 9.1139745387623293e+02, 3.4420536240917409e+02,
+             2.0274492151691402e+03 ]
